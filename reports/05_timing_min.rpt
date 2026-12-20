@@ -1,0 +1,190 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type min
+        -max_paths 5
+        -report_by design
+Design : spi_master
+Version: X-2025.06-SP3
+Date   : Sun Dec 20 16:57:59 2026
+****************************************
+Information: Timer using 'CRPR'. (TIM-050)
+
+  Startpoint: state_reg[1] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: done_reg (rising edge-triggered flip-flop clocked by clk)
+  Last common pin: clk
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.00      0.00
+
+  state_reg[1]/CLK (SDFFASX1_HVT)                  0.00      0.00 r
+  state_reg[1]/QN (SDFFASX1_HVT)                   0.43      0.43 f
+  done_reg/D (DFFARX1_HVT)                         0.00      0.43 f
+  data arrival time                                          0.43
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.22      0.22
+  clock reconvergence pessimism                   -0.00      0.22
+  done_reg/CLK (DFFARX1_HVT)                       0.00      0.22 r
+  clock uncertainty                                0.05      0.27
+  library hold time                                0.09      0.35
+  data required time                                         0.35
+  ------------------------------------------------------------------------
+  data required time                                         0.35
+  data arrival time                                         -0.43
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.07
+
+
+
+  Startpoint: state_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: tx_shift_reg[1] (rising edge-triggered flip-flop clocked by clk)
+  Last common pin: clk
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.00      0.00
+
+  state_reg[0]/CLK (SDFFARX1_HVT)                  0.00      0.00 r
+  state_reg[0]/QN (SDFFARX1_HVT)                   0.38      0.39 r
+  HFSBUF_487_99/Y (NBUFFX4_HVT)                    0.23      0.61 r
+  ctmi_567/Y (AND2X1_RVT)                          0.11      0.73 r
+  tx_shift_reg[1]/D (SDFFARX1_HVT)                 0.00      0.73 r
+  data arrival time                                          0.73
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.43      0.43
+  clock reconvergence pessimism                   -0.00      0.43
+  tx_shift_reg[1]/CLK (SDFFARX1_HVT)               0.00      0.43 r
+  clock uncertainty                                0.05      0.48
+  library hold time                                0.00      0.48
+  data required time                                         0.48
+  ------------------------------------------------------------------------
+  data required time                                         0.48
+  data arrival time                                         -0.73
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.24
+
+
+
+  Startpoint: state_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: bit_cnt_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Last common pin: clk
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.00      0.00
+
+  state_reg[0]/CLK (SDFFARX1_HVT)                  0.00      0.00 r
+  state_reg[0]/QN (SDFFARX1_HVT)                   0.33      0.33 f
+  HFSBUF_487_99/Y (NBUFFX4_HVT)                    0.21      0.54 f
+  ctmi_570/Y (NOR2X0_RVT)                          0.19      0.74 r
+  bit_cnt_reg[0]/D (SDFFARX1_HVT)                  0.00      0.74 r
+  data arrival time                                          0.74
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.43      0.43
+  clock reconvergence pessimism                   -0.00      0.43
+  bit_cnt_reg[0]/CLK (SDFFARX1_HVT)                0.00      0.43 r
+  clock uncertainty                                0.05      0.48
+  library hold time                                0.00      0.48
+  data required time                                         0.48
+  ------------------------------------------------------------------------
+  data required time                                         0.48
+  data arrival time                                         -0.74
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.26
+
+
+
+  Startpoint: state_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: tx_shift_reg[2] (rising edge-triggered flip-flop clocked by clk)
+  Last common pin: clk
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.00      0.00
+
+  state_reg[0]/CLK (SDFFARX1_HVT)                  0.00      0.00 r
+  state_reg[0]/QN (SDFFARX1_HVT)                   0.38      0.39 r
+  HFSBUF_487_99/Y (NBUFFX4_HVT)                    0.23      0.61 r
+  ctmi_579/Y (AO22X1_RVT)                          0.17      0.78 r
+  tx_shift_reg[2]/D (SDFFARX1_HVT)                 0.00      0.78 r
+  data arrival time                                          0.78
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.43      0.43
+  clock reconvergence pessimism                   -0.00      0.43
+  tx_shift_reg[2]/CLK (SDFFARX1_HVT)               0.00      0.43 r
+  clock uncertainty                                0.05      0.48
+  library hold time                               -0.00      0.48
+  data required time                                         0.48
+  ------------------------------------------------------------------------
+  data required time                                         0.48
+  data arrival time                                         -0.78
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.30
+
+
+
+  Startpoint: state_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: tx_shift_reg[6] (rising edge-triggered flip-flop clocked by clk)
+  Last common pin: clk
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: clk
+  Path Type: min
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.00      0.00
+
+  state_reg[0]/CLK (SDFFARX1_HVT)                  0.00      0.00 r
+  state_reg[0]/QN (SDFFARX1_HVT)                   0.38      0.39 r
+  HFSBUF_487_99/Y (NBUFFX4_HVT)                    0.23      0.61 r
+  ctmi_575/Y (AO22X1_RVT)                          0.17      0.78 r
+  tx_shift_reg[6]/D (SDFFARX1_HVT)                 0.00      0.78 r
+  data arrival time                                          0.78
+
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.43      0.43
+  clock reconvergence pessimism                   -0.00      0.43
+  tx_shift_reg[6]/CLK (SDFFARX1_HVT)               0.00      0.43 r
+  clock uncertainty                                0.05      0.48
+  library hold time                               -0.00      0.48
+  data required time                                         0.48
+  ------------------------------------------------------------------------
+  data required time                                         0.48
+  data arrival time                                         -0.78
+  ------------------------------------------------------------------------
+  slack (MET)                                                0.30
+
+
+1

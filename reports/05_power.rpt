@@ -1,0 +1,51 @@
+****************************************
+Report : power
+        -significant_digits 2
+Design : spi_master
+Version: X-2025.06-SP3
+Date   : Sun Dec 20 16:57:59 2026
+****************************************
+Mode: default
+Corner: default
+Scenario: default
+Voltage: 0.75
+Temperature: 125.00
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.00 (default)
+VSS (ground) probability 1.00 (default)
+
+  Cell Internal Power    = 1.07e+07 pW ( 88.7%)
+  Net Switching Power    = 1.36e+06 pW ( 11.3%)
+Total Dynamic Power      = 1.21e+07 pW (100.0%)
+
+Cell Leakage Power       = 4.99e+06 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+memory                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+black_box                 0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+clock_network             6.47e+06               8.08e+05               3.46e+05               7.62e+06    ( 44.6%)        i
+register                  3.88e+06               1.09e+05               2.59e+06               6.58e+06    ( 38.5%)         
+sequential                0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+combinational             3.92e+05               4.46e+05               2.05e+06               2.89e+06    ( 16.9%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                     1.07e+07 pW            1.36e+06 pW            4.99e+06 pW            1.71e+07 pW
+1

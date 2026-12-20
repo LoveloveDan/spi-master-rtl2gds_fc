@@ -1,0 +1,213 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 5
+        -report_by design
+Design : spi_master
+Version: X-2025.06-SP3
+Date   : Sun Dec 20 16:53:45 2026
+****************************************
+
+  Startpoint: clk_div[0] (input port clocked by clk)
+  Endpoint: clock_gate_tx_shift_reg (rising clock gating-check end-point clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: **in2reg_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  input external delay                             2.00      2.00 f
+  clk_div[0] (in)                                  0.00      2.00 f
+  ctmi_514/Y (AO22X1_RVT)                          0.19      2.19 f
+  ctmi_513/Y (AO222X1_RVT)                         0.23      2.42 f
+  ctmi_509/Y (AO222X1_RVT)                         0.19      2.61 f
+  ctmi_507/Y (AO22X1_RVT)                          0.12      2.73 f
+  ctmi_505/Y (OA222X1_RVT)                         0.21      2.94 f
+  ctmi_503/Y (OA222X1_RVT)                         0.23      3.17 f
+  ctmi_502/Y (AND2X2_RVT)                          0.22      3.39 f
+  HFSINV_448_95/Y (INVX0_HVT)                      0.13      3.52 r
+  ctmi_526/Y (OA21X1_RVT)                          0.15      3.67 r
+  ctmi_524/Y (NAND4X0_RVT)                         0.19      3.86 f
+  ctmi_530/Y (AND2X1_RVT)                          0.21      4.06 f
+  ctmi_532/Y (NAND2X0_RVT)                         0.12      4.19 r
+  ctmi_533/Y (INVX0_RVT)                           0.08      4.27 f
+  clock_gate_tx_shift_reg/EN (CGLPPRX2_HVT)        0.00      4.27 f
+  data arrival time                                          4.27
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (ideal)                     -0.34      9.66
+  clock_gate_tx_shift_reg/CLK (CGLPPRX2_HVT)       0.00      9.66 r
+  clock uncertainty                               -0.20      9.46
+  library setup time                              -0.45      9.01
+  data required time                                         9.01
+  ------------------------------------------------------------------------
+  data required time                                         9.01
+  data arrival time                                         -4.27
+  ------------------------------------------------------------------------
+  slack (MET)                                                4.74
+
+
+
+  Startpoint: clk_div[0] (input port clocked by clk)
+  Endpoint: mosi_reg (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: **in2reg_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  input external delay                             2.00      2.00 r
+  clk_div[0] (in)                                  0.00      2.00 r
+  ctmi_514/Y (AO22X1_RVT)                          0.18      2.18 r
+  ctmi_513/Y (AO222X1_RVT)                         0.25      2.42 r
+  ctmi_509/Y (AO222X1_RVT)                         0.23      2.65 r
+  ctmi_507/Y (AO22X1_RVT)                          0.15      2.80 r
+  ctmi_505/Y (OA222X1_RVT)                         0.20      3.00 r
+  ctmi_503/Y (OA222X1_RVT)                         0.21      3.20 r
+  ctmi_502/Y (AND2X2_RVT)                          0.21      3.41 r
+  HFSINV_448_95/Y (INVX0_HVT)                      0.20      3.61 f
+  ctmi_526/Y (OA21X1_RVT)                          0.21      3.82 f
+  ctmi_524/Y (NAND4X0_RVT)                         0.16      3.98 r
+  ctmi_530/Y (AND2X1_RVT)                          0.16      4.13 r
+  ctmi_532/Y (NAND2X0_RVT)                         0.10      4.23 f
+  ctmi_73/Y (OA221X1_RVT)                          0.24      4.47 f
+  mosi_reg/D (SDFFARX1_HVT)                        0.00      4.47 f
+  data arrival time                                          4.47
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (ideal)                      0.00     10.00
+  mosi_reg/CLK (SDFFARX1_HVT)                      0.00     10.00 r
+  clock uncertainty                               -0.20      9.80
+  library setup time                              -0.51      9.29
+  data required time                                         9.29
+  ------------------------------------------------------------------------
+  data required time                                         9.29
+  data arrival time                                         -4.47
+  ------------------------------------------------------------------------
+  slack (MET)                                                4.82
+
+
+
+  Startpoint: clk_div[0] (input port clocked by clk)
+  Endpoint: div_cnt_reg[3] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: **in2reg_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  input external delay                             2.00      2.00 r
+  clk_div[0] (in)                                  0.00      2.00 r
+  ctmi_514/Y (AO22X1_RVT)                          0.18      2.18 r
+  ctmi_513/Y (AO222X1_RVT)                         0.25      2.42 r
+  ctmi_509/Y (AO222X1_RVT)                         0.23      2.65 r
+  ctmi_507/Y (AO22X1_RVT)                          0.15      2.80 r
+  ctmi_505/Y (OA222X1_RVT)                         0.20      3.00 r
+  ctmi_503/Y (OA222X1_RVT)                         0.21      3.20 r
+  ctmi_502/Y (AND2X2_RVT)                          0.21      3.41 r
+  HFSINV_53_94/Y (INVX0_HVT)                       0.36      3.77 f
+  ctmi_76/Y (AOI221X1_RVT)                         0.51      4.28 r
+  div_cnt_reg[3]/D (SDFFARX1_HVT)                  0.00      4.28 r
+  data arrival time                                          4.28
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (ideal)                      0.00     10.00
+  div_cnt_reg[3]/CLK (SDFFARX1_HVT)                0.00     10.00 r
+  clock uncertainty                               -0.20      9.80
+  library setup time                              -0.39      9.41
+  data required time                                         9.41
+  ------------------------------------------------------------------------
+  data required time                                         9.41
+  data arrival time                                         -4.28
+  ------------------------------------------------------------------------
+  slack (MET)                                                5.13
+
+
+
+  Startpoint: done_reg (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: done (output port clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: **reg2out_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+
+  done_reg/CLK (DFFARX1_HVT)                       0.00      0.00 r
+  done_reg/Q (DFFARX1_HVT)                         2.17      2.17 f
+  HFSBUF_4_81/Y (NBUFFX4_HVT)                      0.40      2.57 f
+  done (out)                                       0.00      2.57 f
+  data arrival time                                          2.57
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (ideal)                      0.00     10.00
+  clock uncertainty                               -0.20      9.80
+  output external delay                           -2.00      7.80
+  data required time                                         7.80
+  ------------------------------------------------------------------------
+  data required time                                         7.80
+  data arrival time                                         -2.57
+  ------------------------------------------------------------------------
+  slack (MET)                                                5.23
+
+
+
+  Startpoint: clk_div[0] (input port clocked by clk)
+  Endpoint: state_reg[0] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: **in2reg_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (ideal)                      0.00      0.00
+  input external delay                             2.00      2.00 f
+  clk_div[0] (in)                                  0.00      2.00 f
+  ctmi_514/Y (AO22X1_RVT)                          0.19      2.19 f
+  ctmi_513/Y (AO222X1_RVT)                         0.23      2.42 f
+  ctmi_509/Y (AO222X1_RVT)                         0.19      2.61 f
+  ctmi_507/Y (AO22X1_RVT)                          0.12      2.73 f
+  ctmi_505/Y (OA222X1_RVT)                         0.21      2.94 f
+  ctmi_503/Y (OA222X1_RVT)                         0.23      3.17 f
+  ctmi_502/Y (AND2X2_RVT)                          0.22      3.39 f
+  HFSINV_448_95/Y (INVX0_HVT)                      0.13      3.52 r
+  ctmi_526/Y (OA21X1_RVT)                          0.15      3.67 r
+  ctmi_524/Y (NAND4X0_RVT)                         0.19      3.86 f
+  ctmi_530/Y (AND2X1_RVT)                          0.21      4.06 f
+  state_reg[0]/D (SDFFARX1_HVT)                    0.00      4.06 f
+  data arrival time                                          4.06
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (ideal)                      0.00     10.00
+  state_reg[0]/CLK (SDFFARX1_HVT)                  0.00     10.00 r
+  clock uncertainty                               -0.20      9.80
+  library setup time                              -0.50      9.30
+  data required time                                         9.30
+  ------------------------------------------------------------------------
+  data required time                                         9.30
+  data arrival time                                         -4.06
+  ------------------------------------------------------------------------
+  slack (MET)                                                5.24
+
+
+1

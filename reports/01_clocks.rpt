@@ -1,0 +1,19 @@
+****************************************
+Report : clock
+Design : spi_master
+Mode   : default
+Version: X-2025.06-SP3
+Date   : Sun Dec 20 12:19:29 2026
+****************************************
+
+
+Attributes:
+    p - Propagated clock
+    G - Generated  clock
+    U - Unexpanded generated clock
+
+Clock          Period   Waveform            Attrs     Sources
+--------------------------------------------------------------------------------
+clk             10.00   {0 5}                         {clk}
+
+1

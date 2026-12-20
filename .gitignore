@@ -1,0 +1,17 @@
+# Fusion Compiler working directory & databases
+work/
+*.dlib/
+HDL_LIBRARIES/
+
+# Synopsys logs, SVF & temporary files
+*.log
+*.svf
+fc_output.txt
+fc_command.log
+*.bak
+*.save*
+*~
+
+# OS files
+.DS_Store
+Thumbs.db

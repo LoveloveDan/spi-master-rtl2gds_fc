@@ -1,0 +1,6 @@
+../outputs/spi_master.max_tlu_125.spef for scenarios: 
+	 scenario: default, corner type: late
+
+../outputs/spi_master.min_tlu_125.spef for scenarios: 
+	 scenario: default, corner type: early
+

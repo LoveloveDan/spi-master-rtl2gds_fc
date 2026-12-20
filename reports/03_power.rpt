@@ -1,0 +1,80 @@
+****************************************
+Report : power
+        -significant_digits 2
+Design : spi_master
+Version: X-2025.06-SP3
+Date   : Sun Dec 20 16:53:45 2026
+****************************************
+Information: Activity propagation will be performed for scenario default.
+Information: Doing activity propagation for mode 'default' and corner 'default' with effort level 'medium'. (POW-024)
+Information: Timer-derived activity data is cached on scenario default (POW-052)
+Infomation: Fast mode activity propagation power.rtl_activity_annotation setup is ignored. Always use accurate mode.
+Information: Running switching activity propagation with 4 threads!
+
+ **** Information : No. of simulation cycles = 7 ****
+Mode: default
+Corner: default
+Scenario: default
+Voltage: 0.75
+Temperature: 125.00
+
+Voltage Unit         : 1V
+Capacitance Unit     : 1fF
+Time Unit            : 1ns
+Temperature Unit     : 1C
+Dynamic Power Unit   : 1pW
+Leakage Power Unit   : 1pW
+
+Switched supply net power scaling:
+scaling for leakage power
+
+Supply nets:
+VDD (power) probability 1.00 (default)
+VSS (ground) probability 1.00 (default)
+Warning: Power table extrapolation (extrapolation mode) for port D on cell div_cnt_reg[2] for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.068703 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell div_cnt_reg[2] for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Q on cell div_cnt_reg[2] for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port QN on cell div_cnt_reg[2] for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port D on cell div_cnt_reg[1] for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.070267 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell div_cnt_reg[1] for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port Q on cell div_cnt_reg[1] for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port QN on cell div_cnt_reg[1] for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000000 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port D on cell mosi_reg for parameter Tinp. Lowest table value = inf, highest table value = inf, value = 0.079288 (POW-046)
+Warning: Power table extrapolation (extrapolation mode) for port CLK on cell mosi_reg for parameter Tinp. Lowest table value = 0.016000, highest table value = 1.024000, value = 0.000000 (POW-046)
+Note - message 'POW-046' limit (10) exceeded. Remainder will be suppressed.
+Warning: Fall toggles on pin done_reg/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin state_reg[1]/Q are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin rx_data_reg[6]/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin rx_data_reg[5]/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin rx_data_reg[4]/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin rx_data_reg[3]/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin rx_data_reg[2]/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin rx_data_reg[1]/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin rx_data_reg[0]/QN are impossible given input states; converted to rise toggles. (POW-069)
+Warning: Fall toggles on pin rx_data_reg[7]/QN are impossible given input states; converted to rise toggles. (POW-069)
+Note - message 'POW-069' limit (10) exceeded. Remainder will be suppressed.
+
+  Cell Internal Power    = 1.11e+07 pW ( 88.5%)
+  Net Switching Power    = 1.44e+06 pW ( 11.5%)
+Total Dynamic Power      = 1.26e+07 pW (100.0%)
+
+Cell Leakage Power       = 4.99e+06 pW
+
+
+  Attributes
+  ----------
+      u  -  User defined power group
+      i  -  Includes clock pin internal power
+
+Power Group         Internal Power        Switching Power          Leakage Power            Total Power    (   %  )    Attrs
+-----------------------------------------------------------------------------------------------------------------------------
+io_pad                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+memory                    0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+black_box                 0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+clock_network             6.89e+06               8.84e+05               2.35e+05               8.01e+06    ( 45.6%)        i
+register                  3.87e+06               1.13e+05               2.59e+06               6.58e+06    ( 37.4%)         
+sequential                0.00e+00               0.00e+00               0.00e+00               0.00e+00    (  0.0%)         
+combinational             3.82e+05               4.47e+05               2.16e+06               2.99e+06    ( 17.0%)         
+-----------------------------------------------------------------------------------------------------------------------------
+Total                     1.11e+07 pW            1.44e+06 pW            4.99e+06 pW            1.76e+07 pW
+1
